@@ -8,3 +8,8 @@ dist/
 riskpulse.db
 reports_out/
 .DS_Store
+
+node_modules/
+venv/
+.next/
+.env
