@@ -1,5 +1,7 @@
 # RiskPulse -- Real-Time Portfolio Risk & VaR Engine
 
+**Live demo:** https://tpuripanda-riskpulse.vercel.app runs this package, unmodified, in the browser via Pyodide: VaR/ES by all three methods and the 750-day Kupiec/Christoffersen backtest. Source for the page is in `web/`.
+
 A real-time portfolio risk engine: three 1-day 99% VaR methods (parametric
 delta-normal, historical simulation, 10,000-path Monte Carlo with
 Cholesky-correlated shocks) plus Expected Shortfall, a live tick-driven
